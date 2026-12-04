@@ -55,9 +55,9 @@ flowchart LR
 
 ---
 
-## Enterprise experience: TikTok EMEA, Dublin (Jan 2022 – Oct 2026)
+## Enterprise experience: TikTok EMEA, Dublin (Jan 2022 – Sep 2026)
 
-*Contract via Hylas Technology (Jan 2022 – Feb 2023), then full-time IT Operations Engineer (Mar 2023 – Oct 2026). The role ended when TikTok centralised its EMEA service desk.*
+*Contract via Hylas Technology (Jan 2022 – Feb 2023), then full-time IT Operations Engineer (Mar 2023 – Sep 2026). The role ended when TikTok centralised its EMEA service desk.*
 
 - **Escalation point (L2/L3)** for identity, access, VPN, network, endpoint and server incidents, owned through to resolution and written up as reusable runbooks.
 - **Identity lifecycle:** created and disabled Entra ID accounts, reset passwords and MFA, assigned Microsoft 365 licences, groups and shared mailboxes.

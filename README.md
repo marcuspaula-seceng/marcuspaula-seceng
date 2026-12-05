@@ -2,7 +2,7 @@
 
 # Marcus Paula
 
-### IT Operations Engineer → Security Operations
+### IT Support Engineer (IT Operations) → Security Operations
 
 **14 years in IT (since 2012) · 4 years in TikTok's EMEA IT team, Dublin · Identity, endpoints and service management · Building a SOC / blue-team skill set in public**
 
@@ -23,10 +23,10 @@
 
 | Area | Summary |
 |---|---|
-| **Current level** | IT Operations Engineer, L2/L3 escalation point (TikTok Technology Ireland, 2022–2026) |
+| **Current level** | IT Support Engineer (IT Operations), L2/L3 escalation point (TikTok Technology Ireland, 2022-2026) |
 | **Core strengths** | Identity & access (Entra ID, AD, M365) · Windows & macOS endpoint lifecycle · Jira service desk · ITAM · PowerShell automation |
 | **Measured results** | Device preparation **60 → 15 min** · imaging network **100 Mbps → 1 Gbps** · **5,000+ assets** reconciled to **99%** audit visibility · **~400 devices** deployed at one Dublin site |
-| **Security track** | 26 TryHackMe SOC Level 1 rooms documented · Sigma & Sentinel detection labs · DFIR playbooks · IAM / Zero Trust lab |
+| **Security track** | 33 TryHackMe labs documented · 4 Hack The Box machines · HTB Academy AI Red Teamer (3 modules) · Sigma & Sentinel detection labs · DFIR playbooks · IAM / Zero Trust lab |
 | **Education** | Postgraduate study in Cyber Security, NCI (programme on hold) · Enterprise Development Programme, TU Dublin |
 | **Languages** | English (full professional) · Portuguese (native) |
 
@@ -36,7 +36,7 @@
 
 | Years | Role | Organisation | What it added |
 |---|---|---|---|
-| **2023 – 2026** | **IT Operations Engineer** | TikTok Technology Ireland, Dublin | L2/L3 escalation, Entra ID & M365 lifecycle, Mac & Windows fleet, Jira service desk |
+| **2023 – 2026** | **IT Support Engineer (IT Operations)** | TikTok Technology Ireland, Dublin | L2/L3 escalation, Entra ID & M365 lifecycle, Mac & Windows fleet, Jira service desk |
 | **2022 – 2023** | IT Operations (contract) | TikTok EMEA via Hylas Technology | Imaging servers for EMEA & China, 400-device site rollout, asset audit across 3 sites |
 | **2020 – 2021** | Cyber Security Consultant (freelance) | NNK Real Estate Investment Management | Risk advisory, GRC, GDPR, incident-response support |
 | **2019 – 2021** | Security Officer | Provincial (TikTok and Facebook sites) | Access control, CCTV, incident reporting, security culture |
@@ -57,7 +57,7 @@ flowchart LR
 
 ## Enterprise experience: TikTok EMEA, Dublin (Jan 2022 – Sep 2026)
 
-*Contract via Hylas Technology (Jan 2022 – Feb 2023), then full-time IT Operations Engineer (Mar 2023 – Sep 2026). The role ended when TikTok centralised its EMEA service desk.*
+*Contract via Hylas Technology (Jan 2022 – Feb 2023), then full-time IT Support Engineer (IT Operations) (Mar 2023 – Sep 2026). The role ended when TikTok centralised its EMEA service desk.*
 
 - **Escalation point (L2/L3)** for identity, access, VPN, network, endpoint and server incidents, owned through to resolution and written up as reusable runbooks.
 - **Identity lifecycle:** created and disabled Entra ID accounts, reset passwords and MFA, assigned Microsoft 365 licences, groups and shared mailboxes.
@@ -91,7 +91,8 @@ Every repository says what is **professional work**, a **hands-on lab** or **stu
 
 | Repository | What it shows |
 |---|---|
-| [**cybersecurity-labs**](https://github.com/marcuspaula-seceng/cybersecurity-labs) | **26 TryHackMe SOC Level 1 rooms**, step by step with screenshots (Splunk, SIEM, EDR, phishing, MITRE ATT&CK, Wireshark), plus Hack The Box write-ups |
+| [**cybersecurity-labs**](https://github.com/marcuspaula-seceng/cybersecurity-labs) | **33 TryHackMe labs** (SOC Level 1, EDR, SIEM, SOAR, malware analysis, phishing) and **4 Hack The Box machines**, step by step with screenshots |
+| [**Hack The Box Academy — AI Red Teamer**](https://github.com/marcuspaula-seceng/cybersecurity-labs/tree/main/hackthebox) | Summary of the first **3 modules** of the AI Red Teamer path (ML fundamentals, AI in InfoSec, red teaming AI), with detailed notes kept in a private repository |
 | [**sentinel-detection-lab**](https://github.com/marcuspaula-seceng/sentinel-detection-lab) | Microsoft Sentinel analytics rules, local KQL evaluator, 45 fixtures, triage playbook, CI |
 | [**windows-detection-engineering-lab**](https://github.com/marcuspaula-seceng/windows-detection-engineering-lab) | Sigma rules for Windows validated in CI against public EVTX samples |
 | [**dfir-playbook**](https://github.com/marcuspaula-seceng/dfir-playbook) | Incident-response runbooks, triage scripts, chain of custody, evidence templates |
@@ -148,7 +149,8 @@ Every repository says what is **professional work**, a **hands-on lab** or **stu
 
 ## Currently
 
-- Completing the **TryHackMe SOC Level 1** path (phishing, network traffic, Windows and Linux monitoring, SIEM triage).
+- Completing the **TryHackMe SOC Level 1** path (phishing, network traffic, Windows and Linux monitoring, SIEM triage) — 33 labs documented so far.
+- Working through the **Hack The Box Academy AI Red Teamer** path (3 of 12 modules: AI fundamentals, AI in InfoSec, red teaming AI) with a documented data-poisoning skills assessment.
 - Building out a **Jira Service Management** lab: request types, SLAs, queues, automation, Assets (CMDB), change with CAB approval.
 - Next certifications: **SC-200**, **MD-102**, **Jamf 100**.
 

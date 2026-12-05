@@ -149,7 +149,7 @@ Every repository says what is **professional work**, a **hands-on lab** or **stu
 
 ## Currently
 
-- Completing the **TryHackMe SOC Level 1** path (phishing, network traffic, Windows and Linux monitoring, SIEM triage) — 33 labs documented so far.
+- Completing the **TryHackMe SOC Level 1** path (phishing, network traffic, Windows and Linux monitoring, SIEM triage) — 31 SOC Level 1 labs and 2 CTF labs documented so far.
 - Working through the **Hack The Box Academy AI Red Teamer** path (3 of 12 modules: AI fundamentals, AI in InfoSec, red teaming AI) with a documented data-poisoning skills assessment.
 - Building out a **Jira Service Management** lab: request types, SLAs, queues, automation, Assets (CMDB), change with CAB approval.
 - Next certifications: **SC-200**, **MD-102**, **Jamf 100**.

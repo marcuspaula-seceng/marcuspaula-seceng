@@ -2,7 +2,7 @@
 
 # Marcus Paula
 
-### IT Operations Engineer → Security Operations
+### IT Support Engineer (IT Operations) → Security Operations
 
 **14 years in IT (since 2012) · 4 years in TikTok's EMEA IT team, Dublin · Identity, endpoints and service management · Building a SOC / blue-team skill set in public**
 
@@ -23,7 +23,7 @@
 
 | Area | Summary |
 |---|---|
-| **Current level** | IT Operations Engineer, L2/L3 escalation point (TikTok Technology Ireland, 2022–2026) |
+| **Last role** | IT Support Engineer (IT Operations), L2/L3 escalation point (TikTok Technology Ireland, 2022–2026) |
 | **Core strengths** | Identity & access (Entra ID, AD, M365) · Windows & macOS endpoint lifecycle · Jira service desk · ITAM · PowerShell automation |
 | **Measured results** | Device preparation **60 → 15 min** · imaging network **100 Mbps → 1 Gbps** · **5,000+ assets** reconciled to **99%** audit visibility · **~400 devices** deployed at one Dublin site |
 | **Security track** | 26 TryHackMe SOC Level 1 rooms documented · Sigma & Sentinel detection labs · DFIR playbooks · IAM / Zero Trust lab |
@@ -36,10 +36,10 @@
 
 | Years | Role | Organisation | What it added |
 |---|---|---|---|
-| **2023 – 2026** | **IT Operations Engineer** | TikTok Technology Ireland, Dublin | L2/L3 escalation, Entra ID & M365 lifecycle, Mac & Windows fleet, Jira service desk |
+| **2023 – 2026** | **IT Support Engineer (IT Operations)** | TikTok Technology Ireland, Dublin | L2/L3 escalation, Entra ID & M365 lifecycle, Mac & Windows fleet, Jira service desk |
 | **2022 – 2023** | IT Operations (contract) | TikTok EMEA via Hylas Technology | Imaging servers for EMEA & China, 400-device site rollout, asset audit across 3 sites |
 | **2020 – 2021** | Cyber Security Consultant (freelance) | NNK Real Estate Investment Management | Risk advisory, GRC, GDPR, incident-response support |
-| **2019 – 2021** | Security Officer | Provincial (TikTok and Facebook sites) | Access control, CCTV, incident reporting, security culture |
+| **2019 – 2021** | Security Officer, GSOC / Control Room (contract) | Provincial (TikTok, Facebook and Ford sites) | Access control, CCTV and alarm monitoring, security tickets and client reports, incident response and escalation |
 | **2018 – 2019** | IT Support Engineer (contract) | Ergo, Dublin | Enterprise end-user support |
 | **2012 – 2020** | IT Infrastructure Engineer (freelance) | Academic Bridge, Dublin | Endpoints, Microsoft 365, networking, user accounts |
 | **2026 →** | Security operations track | Independent labs | TryHackMe SOC Level 1, detection engineering, DFIR, Jira Service Management lab |
@@ -57,7 +57,7 @@ flowchart LR
 
 ## Enterprise experience: TikTok EMEA, Dublin (Jan 2022 – Sep 2026)
 
-*Contract via Hylas Technology (Jan 2022 – Feb 2023), then full-time IT Operations Engineer (Mar 2023 – Sep 2026). The role ended when TikTok centralised its EMEA service desk.*
+*Contract via Hylas Technology (Jan 2022 – Feb 2023), then full-time IT Support Engineer (IT Operations) (Mar 2023 – Sep 2026). The role ended when TikTok centralised its EMEA service desk.*
 
 - **Escalation point (L2/L3)** for identity, access, VPN, network, endpoint and server incidents, owned through to resolution and written up as reusable runbooks.
 - **Identity lifecycle:** created and disabled Entra ID accounts, reset passwords and MFA, assigned Microsoft 365 licences, groups and shared mailboxes.
